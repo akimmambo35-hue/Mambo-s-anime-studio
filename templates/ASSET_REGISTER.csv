@@ -1,0 +1,2 @@
+asset_id,project_id,asset_type,name,description,version,status,source_or_creator,rights_status,visual_consistency_notes,file_path,related_character_or_scene
+CHAR-001,example-project,character-model,Lead character,Front side and back model sheet,v01,DRAFT,Original,OWNER_CREATED,Preserve silhouette hairstyle costume and palette,assets/characters/lead/v01.png,lead-character
