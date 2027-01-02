@@ -1,0 +1,2 @@
+project_id,episode_id,scene_id,shot_id,shot_number,shot_type,framing,camera_angle,camera_movement,action,dialogue_or_audio,duration_seconds,characters,location,asset_ids,continuity_notes,status
+example-project,S01E01,SC01,SH001,1,establishing,wide,eye-level,slow-pan,Establish the location,Ambient sound,4,,"Main street",BG-001,Dawn lighting; keep signage consistent,DRAFT
