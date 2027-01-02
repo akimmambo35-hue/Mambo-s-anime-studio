@@ -44,3 +44,9 @@ Foundation repository and packaged v1/v2 resources. The website package is a fro
 - [Storyboard Shot List](templates/STORYBOARD_SHOTLIST.csv)
 - [Asset Register](templates/ASSET_REGISTER.csv)
 - [Production Manager Prompt](prompts/PRODUCTION_MANAGER_PROMPT.md)
+
+## Cloud workspace foundation
+- [Cloud workspace setup](docs/CLOUD_WORKSPACE_SETUP.md)
+- [Supabase database migration](supabase/migrations/0001_studio_schema.sql)
+
+Cloud sync is prepared but not activated. Connect Supabase and configure the project before enabling cross-device storage. Never commit service-role keys.
