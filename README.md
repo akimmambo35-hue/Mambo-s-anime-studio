@@ -33,3 +33,14 @@ Designed for ChatGPT, Claude, GitHub-based workflows, and production tools such 
 
 ## Status
 Foundation repository and packaged v1/v2 resources. The website package is a front-end prototype; AI generation, cloud persistence, and cross-device sync require separate connected services and backend configuration.
+
+
+## Production Engine
+- [Production Engine](docs/PRODUCTION_ENGINE.md)
+- [Remotion Pipeline Blueprint](docs/REMOTION_PIPELINE.md)
+- [Quality Gate Checklist](docs/QUALITY_GATE_CHECKLIST.md)
+- [Project Registry](templates/PROJECT_REGISTRY.json)
+- [Episode Production Card](templates/EPISODE_PRODUCTION_CARD.md)
+- [Storyboard Shot List](templates/STORYBOARD_SHOTLIST.csv)
+- [Asset Register](templates/ASSET_REGISTER.csv)
+- [Production Manager Prompt](prompts/PRODUCTION_MANAGER_PROMPT.md)
