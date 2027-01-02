@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "projects": [
+    {
+      "project_id": "project-example",
+      "title": "Example Project",
+      "format": "anime",
+      "status": "IDEA",
+      "genre": [],
+      "logline": "",
+      "story_bible": "projects/project-example/story-bible.md",
+      "continuity_ledger": "projects/project-example/continuity.md",
+      "created_at": "YYYY-MM-DD",
+      "updated_at": "YYYY-MM-DD",
+      "tags": []
+    }
+  ]
+}
